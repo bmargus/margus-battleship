@@ -1,1 +1,1 @@
-{"name":"margus-naval-warfare","version":"1.0.0","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
+{"name":"margus-naval-warfare","version":"1.0.0","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=18"}}
